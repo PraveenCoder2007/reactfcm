@@ -1,0 +1,105 @@
+.App {
+  text-align: center;
+  padding: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin: 8px;
+  transition: all 0.3s;
+}
+
+button:hover:not(:disabled) {
+  background-color: #45a049;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.token-box, .actions, .history-box {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: #f9f9f9;
+  text-align: left;
+}
+
+.info {
+  color: #4CAF50;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.actions {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.actions h3 {
+  margin-top: 0;
+}
+
+.actions button {
+  background-color: white;
+  color: #667eea;
+  font-weight: bold;
+}
+
+.actions button:hover:not(:disabled) {
+  background-color: #f0f0f0;
+}
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 12px;
+  resize: none;
+}
+
+.history-box {
+  background-color: #fff;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.history-item {
+  padding: 12px;
+  margin: 10px 0;
+  border-left: 4px solid #4CAF50;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+}
+
+.history-time {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.history-title {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.history-body {
+  color: #555;
+  font-size: 14px;
+}
